@@ -1,5 +1,9 @@
 <h1 align="center">Hello 👋 I'm Mubtasim Ahmed </h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Frontend+Developer;Learning+Flutter+%26+Django;TypeScript+Enthusiast;Building+Projects+Everyday" />
+</p>
+
 <h3 align="center">CST Student | Frontend Developer | Learning Typescript & Flutter with Django </h3>
 
 ---
@@ -16,7 +20,7 @@
 ## 🛠 Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,ts,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,ts,c,cpp,python,flutter,django,git,github,vscode" />
 </p>
 
 ---
@@ -28,6 +32,14 @@
 - BMI Calculator
 - To Do List
 
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| Digital Clock | Real time local clock and date | HTML, CSS, JS |
+| Calculator App | Basic arithmetic calculator | JavaScript |
+| BMI Calculator | BMI calculation with categories | HTML, CSS, JS |
+| To Do List | Task management app | JavaScript |
 ---
 
 ## 🌐 Socials
@@ -36,22 +48,16 @@
   <a href="https://github.com/Mubtasim-Ahmed">
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
+  
+  <a href="[https://github.com/Mubtasim-Ahmed](https://www.linkedin.com/in/mubtasim-ahmed-3a94721b3/)">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
 </p>
-
----
-
-## 📊 GitHub Stats
-
-![Siam's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mubtasim-Ahmed&show_icons=true&theme=tokyonight)
-
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Mubtasim-Ahmed&theme=tokyonight)
 
 ---
 
 ## 📈 Contribution Graph
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Mubtasim-Ahmed&theme=tokyo-night)
+
+
