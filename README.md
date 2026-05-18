@@ -1,7 +1,7 @@
 <h1 align="center">Hello 👋 I'm Mubtasim Ahmed </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Frontend+Developer;Learning+Flutter+%26+Django;TypeScript+Enthusiast;Building+Projects+Everyday" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Frontend+Developer;Learning+Flutter+%26+Django;TypeScript+Enthusiast" />
 </p>
 
 <h3 align="center">CST Student | Frontend Developer | Learning Typescript & Flutter with Django </h3>
